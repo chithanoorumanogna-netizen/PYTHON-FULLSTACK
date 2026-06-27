@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Sign Up Form</title>
+    <style>
+      body {
+        background-image: linear-gradient(to right, hotpink, purple);
+      }
+
+      .form-area {
+        background-color: blue;
+        height: 550px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      form {
+        background-color: white;
+        width: 350px;
+        height: 350px;
+        padding: 30px;
+        border-radius: 50px;
+        display: flex;
+        flex-direction: column;
+      }
+
+      form > h2 {
+        text-align: center;
+        text-decoration: underline;
+        font-weight: bolder;
+      }
+      from > input {
+        height: 30px;
+        border: 2px solid black;
+        border-radius: 50px;
+      }
+
+      .Submit-button {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+      }
+
+      button {
+        margin-top: 10px;
+        width: 120px;
+        height: 40px;
+        background-color: hotpink;
+        border-radius: 10px;
+        border:none;
+        font-weight: bold;
+        font-size: 15px;
+      }
+
+      button:hover {
+        background-color:purple;
+        color:white;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="form-area">
+      <form>
+        <label for="name">Name: </label>
+        <input type="text" id="name" name="name" />
+
+        <label for="email">Email: </label>
+        <input type="email" id="email" name="email" />
+
+        <label for="pass">Password:</label>
+        <input type="password" id="pass" name="pass" />
+
+        <label for="cpass">Confirm Password</label>
+        <input type="password" id="cpass" name="cpass" />
+
+        <button type="submit">Sign Up</button>
+        <a href="signin.html">Alread User? Go to Login</a>
+      </form>
+    </div>
+  </body>
+</html>

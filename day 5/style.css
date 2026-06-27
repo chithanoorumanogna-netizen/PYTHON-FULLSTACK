@@ -1,0 +1,18 @@
+/* universal*/
+* {
+  color: darkmagenta;
+}
+/* element and group */
+h1,
+p {
+  color: brown;
+  text-decoration: underline;
+}
+/* id */
+h1#s {
+  color: green;
+}
+
+h1#e {
+  color: blue;
+}

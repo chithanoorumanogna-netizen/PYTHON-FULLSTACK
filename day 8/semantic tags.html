@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0px;
+        padding: 0px;
+      }
+      header {
+        height: 200px;
+        background-color: #011f4b;
+      }
+      nav {
+        height: 100px;
+        background-color: #03396c;
+      }
+      main {
+        height: 600px;
+        background-color: #005b96;
+        display: flex;
+      }
+      .child1 {
+        width: 70%;
+      }
+      .child2 {
+        width: 30%;
+      }
+      .child1 section {
+        height: 50%;
+        background-color: #6497b1;
+      }
+      .child1 article {
+        height: 50%;
+        background-color: #b3cde0;
+      }
+      .child2 Aside {
+        background-color: #92d2f9;
+        height: 100%;
+      }
+      footer {
+        height:140px;
+        background-color:#cde2ee;
+      }
+      header,
+      footer,
+      nav,
+      section,
+      article,
+      aside {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <header><h1>Header</h1></header>
+    <nav><h1>Navigation Bar</h1></nav>
+    <main>
+      <div class="child1">
+        <section><h1>section</h1></section>
+        <article><h1>artical</h1></article>
+      </div>
+      <div class="child2">
+        <aside><h1>Aside</h1></aside>
+      </div>
+    </main>
+    <footer><h1>Footer</h1></footer>
+  </body>
+</html>

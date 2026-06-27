@@ -1,0 +1,57 @@
+html_content = """
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Resume</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 40px;
+      }
+      h1 {
+        color: #2c3e50;
+      }
+      .section {
+        margin-top: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Manogna Chithanooru</h1>
+    <p>Email: chithanoorumanogna@gmail.com/p>
+    <p>Phone: +91 6304739478</p>
+
+    <div class="section">
+      <h2>Career Objective</h2>
+      <p>
+        To obtain a challenging position where I can utilize my skills and grow
+        professionally.
+      </p>
+    </div>
+
+    <div class="section">
+      <h2>Education</h2>
+      <ul>
+        <li>Diploma in Electronics and Electrical Engineering</li>
+        <li>Intermediate</li>
+        <li>SSC</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Skills</h2>
+      <ul>
+        <li>Python Programming</li>
+        <li>HTML & CSS</li>
+        <li>Embedded Systems</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>Projects</h2>
+      <p>Microchip Embedded System Development Project</p>
+    </div>
+  </body>
+</html>
+""" with open("resume.html", "w") as file: file.write(html_content)
+print("Resume created successfully as resume.html")
